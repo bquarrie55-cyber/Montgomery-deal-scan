@@ -1,0 +1,55 @@
+{
+  "search": {
+    "city": "Montgomery",
+    "state": "AL",
+    "property_type": "Single Family",
+    "status": "Active",
+    "price_min": 40000,
+    "price_max": 140000,
+    "bedrooms_min": 3,
+    "page_limit": 500
+  },
+  "target_zips": ["36109", "36116", "36106", "36111", "36117"],
+
+  "rehab_by_year_built": [
+    {"built_before": 1960, "rehab": 40000},
+    {"built_before": 1990, "rehab": 30000},
+    {"built_before": null, "rehab": 20000}
+  ],
+  "rehab_if_year_unknown": 40000,
+  "arv_fallback_multiple": 1.35,
+  "first_pass_rent_by_beds": {"3": 1304, "4": 1537, "5": 1768},
+  "first_pass_rent_note": "HUD FY2026 Fair Market Rent, Montgomery AL MSA (3BR $1,304, 4BR $1,537; 5BR = 4BR x 1.15)",
+  "tax_rate_of_price": 0.006,
+  "insurance_per_year": 1800,
+
+  "sheet_assumptions": {
+    "_comment": "Mirror of the Pipeline sheet's Assumptions tab. Keep in sync with it.",
+    "target_cash_flow": 200,
+    "max_all_in_pct_arv": 0.75,
+    "max_cash_left_in": 20000,
+    "score_bonus_zips_text": "36116, 36109",
+    "refi_ltv": 0.75,
+    "refi_rate": 0.075,
+    "amort_years": 30,
+    "closing_cost_pct": 0.03,
+    "pm_pct": 0.10,
+    "vacancy_pct": 0.05,
+    "maintenance_pct": 0.05,
+    "capex_pct": 0.05,
+    "buy_score": 75,
+    "maybe_score": 50
+  },
+
+  "target_box": {
+    "_comment": "Blake's BRRRR box. Shown as meets_box in the results; the sheet does its own scoring.",
+    "min_cash_flow": 200,
+    "max_cash_left_in": 15000,
+    "min_dscr": 1.25
+  },
+
+  "min_score_to_report": 50,
+  "avm_top_n": 5,
+  "monthly_call_budget": 25,
+  "scheduled_weekdays_utc": [0, 3]
+}

@@ -1,0 +1,45 @@
+name: Montgomery deal scan
+
+on:
+  schedule:
+    # Mon and Thu 14:17 UTC = 8:17 AM CT in winter (CST), 9:17 AM CT in summer (CDT).
+    - cron: "17 14 * * 1,4"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deal-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check the math against the sheet
+        run: python -m unittest tests/test_math.py
+
+      - name: Scan RentCast
+        env:
+          RENTCAST_API_KEY: ${{ secrets.RENTCAST_API_KEY }}
+        run: python scan.py
+
+      - name: Commit results
+        run: |
+          git config user.name "deal-scan-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results/latest.json seen.json usage.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "Deal scan $(date -u +%Y-%m-%d)"
+            git push
+          fi

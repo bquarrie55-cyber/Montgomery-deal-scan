@@ -1,0 +1,6 @@
+[
+  {"id": "100-Sample-Rd,-Montgomery,-AL-36116", "formattedAddress": "100 Sample Rd, Montgomery, AL 36116", "addressLine1": "100 Sample Rd", "zipCode": "36116", "price": 62000, "bedrooms": 3, "bathrooms": 1, "squareFootage": 1150, "yearBuilt": 1972, "propertyType": "Single Family", "status": "Active", "mlsNumber": "TEST1", "daysOnMarket": 12},
+  {"id": "200-Sample-Dr,-Montgomery,-AL-36106", "formattedAddress": "200 Sample Dr, Montgomery, AL 36106", "addressLine1": "200 Sample Dr", "zipCode": "36106", "price": 95000, "bedrooms": 3, "bathrooms": 2, "squareFootage": 1400, "yearBuilt": 1958, "propertyType": "Single Family", "status": "Active"},
+  {"id": "300-Sample-Ln,-Montgomery,-AL-36105", "formattedAddress": "300 Sample Ln, Montgomery, AL 36105", "addressLine1": "300 Sample Ln", "zipCode": "36105", "price": 50000, "bedrooms": 3, "bathrooms": 1, "yearBuilt": 1950, "propertyType": "Single Family", "status": "Active"},
+  {"id": "400-Sample-Ct,-Montgomery,-AL-36109", "formattedAddress": "400 Sample Ct, Montgomery, AL 36109", "addressLine1": "400 Sample Ct", "zipCode": "36109", "price": 48000, "bedrooms": 4, "bathrooms": 2, "squareFootage": 1600, "propertyType": "Single Family", "status": "Active"}
+]
