@@ -1,5 +1,16 @@
 {
-  "run_at": null,
-  "note": "No scan has run yet.",
+  "run_at": "2026-12-01T04:42:50Z",
+  "date": "2026-12-01",
+  "scanned": 0,
+  "in_target_zips": 0,
+  "new": 0,
+  "reported": 0,
+  "buy": 0,
+  "avm_calls": 0,
+  "calls_used_this_month": 0,
+  "budget": 25,
+  "notes": [
+    "RENTCAST_API_KEY secret is missing, so nothing was scanned."
+  ],
   "listings": []
 }
